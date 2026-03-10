@@ -9,21 +9,27 @@
   <body>
     <div id="app-container">
       <header>
-        <img id="menu-icon" src="assets/hambuger.png" alt="Menu" />
         <nav id="navbar">
-          <div class="logo">LOGO</div>
+          <img id="menu-icon" src="assets/hambuger.png" alt="Menu" />  
+          <h1>Jewelaura</h1>
           <ul class="nav-links">
             <li><a href="/">Home</a></li>
-            <li><a href="#about-us">About Us</a></li>
-            <li><a href="#contact-us">Contact Us</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
+          <div class="nav-icons">
+            <img class="profile" src="assets/Profile.png" alt="Profile-icon" />
+            <img src="assets/Cart.png" alt="Shopping-cart" />
+          </div>
         </nav>
+
         <div id="side-menu">
           <div class="links-side">
             <a href="/">Home</a>
-            <a href="#about-us">About Us</a>
-            <a href="#contact-us">Contact Us</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
           </div>
+          <img src="assets/profile.png" class="side-profile" alt="profile"/>
         </div>
       </header>
       <main>
@@ -43,14 +49,12 @@
             <div class="overlay">
               <h2>Welcome to our Jewelry Store</h2>
               <button class="shop-now">Shop Now</button>
-              <!-- <p>Discover our exquisite collection of handcrafted jewelry, designed to captivate and inspire. From timeless classics to contemporary pieces, we offer a wide range of styles to suit every taste. Explore our unique designs and find the perfect piece to express your individuality.</p> -->
-            </div>
           </div>
         </section>
         <section>
           <div id="feature">
             <div class="line">
-              <h2 class="featured">Featured</h2>
+              <h3 class="featured">Featured</h3>
               <ul class="categories">
                 <li><a href="#rings">Earrings</a></li>
                 <li><a href="#necklaces">Necklaces</a></li>
@@ -64,27 +68,21 @@
           <article class="product">
             <img
               src="assets/bracelet.jpg"
-              alt="Bracelet"
-              height="200px"
-              width="150px" />
+              alt="Bracelet" />
             <h3>Bracelet</h3>
             <p>R800</p>
           </article>
           <article class="product">
             <img
               src="assets/gold-earrings.jpg"
-              alt="Gold Earrings"
-              height="200px"
-              width="150px" />
+              alt="Gold Earrings" />
             <h3>Gold Earrings</h3>
             <p>R350</p>
           </article>
           <article class="product">
             <img
               src="assets/bangle.jpg"
-              alt="Bangle"
-              height="200px"
-              width="150px" />
+              alt="Bangle"/>
             <h3>Bangle</h3>
             <p>R780</p>
           </article>
@@ -100,50 +98,41 @@
               taste. Find the perfect piece to express your individuality.
             </p>
           </div>
-          <article class="img-container2">
-            <img
-              src="assets/ring-necklace.jpg"
-              alt="Necklace"
-              height="100px"
-              width="100px" />
+          <article class="img-container2 img1">
+            <img src="assets/ring-necklace.jpg" alt="Necklace" />
           </article>
-          <article class="img-container2">
-            <img
-              src="assets/color-necklace.jpg"
-              alt="Colorful Necklace"
-              height="150px"
-              width="100px" />
+          <article class="img-container2 img2">
+            <img src="assets/color-necklace.jpg" alt="Colorful Necklace" />
           </article>
-          <article class="img-container2">
-            <img
-              src="assets/bracelets.jpg"
-              alt="Bracelets"
-              height="100px"
-              width="100px" />
+          <article class="img-container2 img3">
+            <img src="assets/bracelets.jpg" alt="Bracelets" />
           </article>
         </section>
       </main>
-      <footer>
+    </div>
+          <footer>
         <div id="footer-container">
           <div class="footer-column">
             <h4>Quick Links</h4>
-            <ul>
-              <li><a href="#">About Us</a></li>
-              <li><a href="#">Contact Us</a></li>
-              <li><a href="#">Privacy Policy</a></li>
+            <ul class="quick-links">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="#">Shipping Policy</a></li>
             </ul>
           </div>
           <div class="footer-column">
             <h4>Follow Us</h4>
-            <a href="#"
-              ><img src="assets/facebook.png" alt="Facebook" width="30"
-            /></a>
-            <a href="#"
-              ><img src="assets/twitter.png" alt="Twitter" width="30"
-            /></a>
-            <a href="#"
-              ><img src="assets/instagram.png" alt="Instagram" width="30"
-            /></a>
+            <div class="social-media">
+              <a href="#"
+                ><img src="assets/facebook.png" alt="Facebook" width="30"
+              /></a>
+              <a href="#"
+                ><img src="assets/twitter.png" alt="Twitter" width="30"
+              /></a>
+              <a href="#"
+                ><img src="assets/instagram.png" alt="Instagram" width="30"
+              /></a>
+            </div>
           </div>
           <div class="footer-column">
             <h4>Subscribe to our Newsletter</h4>
@@ -152,6 +141,6 @@
           </div>
         </div>
       </footer>
-    </div>
+    <script src="script.js"></script>
   </body>
 </html>
